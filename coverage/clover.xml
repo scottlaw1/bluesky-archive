@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1792716510610" clover="3.2.0">
+  <project timestamp="1792716510610" name="All files">
+    <metrics statements="23" coveredstatements="15" conditionals="24" coveredconditionals="18" methods="2" coveredmethods="1" elements="49" coveredelements="34" complexity="0" loc="23" ncloc="23" packages="1" files="1" classes="1"/>
+    <file name="fetch.ts" path="/Users/scottlawrence/Learn/bluesky-archive/src/pipeline/fetch.ts">
+      <metrics statements="23" coveredstatements="15" conditionals="24" coveredconditionals="18" methods="2" coveredmethods="1"/>
+      <line num="7" count="1" type="stmt"/>
+      <line num="12" count="0" type="cond" truecount="0" falsecount="2"/>
+      <line num="13" count="0" type="stmt"/>
+      <line num="15" count="0" type="stmt"/>
+      <line num="16" count="0" type="stmt"/>
+      <line num="18" count="0" type="cond" truecount="0" falsecount="4"/>
+      <line num="19" count="0" type="stmt"/>
+      <line num="24" count="0" type="stmt"/>
+      <line num="25" count="0" type="stmt"/>
+      <line num="54" count="8" type="stmt"/>
+      <line num="55" count="8" type="cond" truecount="2" falsecount="0"/>
+      <line num="57" count="7" type="stmt"/>
+      <line num="59" count="7" type="stmt"/>
+      <line num="60" count="7" type="stmt"/>
+      <line num="62" count="7" type="stmt"/>
+      <line num="63" count="9" type="stmt"/>
+      <line num="70" count="8" type="stmt"/>
+      <line num="71" count="7" type="stmt"/>
+      <line num="73" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="75" count="6" type="stmt"/>
+      <line num="77" count="6" type="stmt"/>
+      <line num="93" count="8" type="stmt"/>
+      <line num="96" count="6" type="stmt"/>
+    </file>
+  </project>
+</coverage>

@@ -64,7 +64,7 @@ export async function fetchAllMyPosts(
       actor: did,
       limit: 100,
       ...(cursor ? { cursor } : {}),
-      filter: "posts_no_replies", // adjust: posts_with_replies, posts_with_media, etc.
+      filter: "posts_with_replies", // adjust: posts_no_replies, posts_with_media, etc.
     });
 
     for (const item of res.data.feed) {
